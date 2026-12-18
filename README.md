@@ -38,7 +38,7 @@
 
 ## Структура репозитория
 - `sql/real_estate_ad_hoc_queries.sql` — запросы по обеим задачам с комментариями
-- `reports/analytical_conclusions.docx` — полный аналитический отчёт с выводами
+- `reports/Аналитические выводы-1.docx` — полный аналитический отчёт с выводами
 
 ## Автор
 Альбина Хисамиева — https://hh.kz/resume/5a87d062ff02197d060039ed1f73624b777a5a?hhtmFrom=profile
